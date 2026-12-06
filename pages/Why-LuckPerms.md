@@ -1,95 +1,95 @@
-**Hi there!** 👋
+**你好！** 👋
 
-Welcome to the LuckPerms project - it's good to have you!
+欢迎来到 LuckPerms 项目 —— 很高兴你能来！
 
-The purpose of this page is to answer a number of questions/reactions people tend to have when they first discover the project, and explain why we think you should use LuckPerms!
+这一页的目的是回答大家初次接触这个项目时常见的疑问，并说明为什么我们认为你应该选择 LuckPerms。
 
-Let's start with some FAQs.
-
-___
-
-#### Yet another permissions plugin?
-Yep. We thought there was room for improvement among the plugins already out there!
-
-LuckPerms is:
-
-* **fast** - written with performance and scalability in mind.
-* **reliable** - trusted by thousands of server admins, and the largest of server networks.
-* **easy to use** - setup permissions using commands, directly in config files, or using the web editor.
-* **flexible** - supports a variety of data storage options, and works on lots of different server types.
-* **extensive** - a plethora of customization options and settings which can be changed to suit your server.
-* **free** - available for download and usage at no cost, and permissively licensed so it can remain free forever.
-
-#### I've been using [x] plugin for years and it works great! Why should I bother switching?
-Most other permission plugins date back a number of years, and increasingly have been abandoned by their original authors, receive no updates, support or bug fixes. LuckPerms is still an active resource and we endeavour to reply to all bug reports, issues and feature requests in a timely manner.
-
-#### LuckPerms seems pretty big/complex and I just want something simple and lightweight.
-Although the plugin has lots of customisation options, the default values are fine for most users.
-The LuckPerms in-game and online interfaces are very straight forward to use, and there is a vast array of information and setup guides you can read here on our wiki! 🎉
-
-#### I run a big network and performance is important. How does LuckPerms perform?
-The plugin has been written and improved over time with large servers in mind. It has proven itself to be very fast and reliable. LuckPerms currently runs on a number of popular networks in the community.
-
-LuckPerms has been designed to make use of multithreading for almost all of its operations. Lookups for permission checks and meta data are cached, and the internal data structures are designed in order to make queries as fast/efficient as possible.
+先来看几个常见问题。
 
 ___
 
-For the rest of this page, let's focus on some of the cool features LuckPerms has, which you may not have seen before / been aware of!
+#### 又一个权限插件？
+没错。我们觉得现有的那些权限插件还有很大的改进空间！
 
-### Web Editor
-As well as the in-game/console command interface, LuckPerms has a web editor which you can use to make changes to your permission data.
+LuckPerms 的特点是：
 
-Anyone can use the editor, it works out of the box and doesn't require any extra setup!
+* **快** —— 从设计之初就把性能与可扩展性放在首位。
+* **可靠** —— 被数以千计的服主采用，包括一些最大的服务器群组。
+* **易用** —— 可以用命令、直接改配置文件，或者用网页版编辑器来设置权限。
+* **灵活** —— 支持多种数据存储方式，并且能跑在各种各样的服务端上。
+* **可定制** —— 提供了大量配置项，可以按你的服务器需求随意调整。
+* **免费** —— 免费下载、免费使用，许可证足够宽松，可以永远免费下去。
+
+#### 我用 [x] 插件好多年了，一直挺好用，为什么要换？
+大多数其他权限插件都已经有些年头了，并且越来越多地被原作者弃坑 —— 不再更新、不再提供支持、也不再修 Bug。LuckPerms 仍在积极维护，我们会尽力及时回复每一份 Bug 报告、issue 和功能请求。
+
+#### LuckPerms 看起来挺庞大/复杂的，我只想要个简单轻量的东西。
+虽然本插件有大量自定义选项，但**默认值对绝大多数用户来说已经足够好**。
+LuckPerms 的游戏内界面和网页界面都非常直观，而且我们的 Wiki 里有大量说明和安装指南可以查阅！🎉
+
+#### 我运营着一个大型群组服，性能很重要。LuckPerms 表现如何？
+本插件在编写和迭代过程中始终把大型服务器放在心上，事实证明它非常快、也非常稳。目前在社区里有多个人气群组服都在用 LuckPerms。
+
+LuckPerms 几乎所有操作都设计成利用多线程执行。权限检查与元数据的查询结果会被缓存，内部数据结构也是围绕"让查询尽可能快"来设计的。
+
+___
+
+接下来的内容，我们挑几个你可能还没见过、或者还没意识到的精彩功能来讲。
+
+### 网页版编辑器
+除了游戏内/控制台命令界面，LuckPerms 还提供了网页版编辑器，可以用来修改你的权限数据。
+
+任何人都能用，开箱即用，不需要额外配置！
 
 ![](../img/whyluckperms-1.png)
 
-It's super easy to use. You can try out a [demo session](https://luckperms.net/editor/demo) or have a look at the editor [wiki page](Web-Editor).
+用起来非常简单。你可以试试[演示会话](https://luckperms.net/editor/demo)，或者看看编辑器的 [Wiki 页面](Web-Editor)。
 
 ___
 
-### Verbose
-LuckPerms has a [verbose](Verbose) system, which allows you to monitor permission checks made by other plugins, occurring in real time.
+### 权限调试
+LuckPerms 提供了[权限调试](Verbose)系统，可以实时监视其他插件发起的权限检查。
 
-You can trace exactly where permission checks originate from - right down to the line of code which caused the check!
+你能精确追踪到每一次权限检查是从哪里发起的 —— 甚至能定位到引发这次检查的那一行代码！
 
 ![](../img/whyluckperms-2.png)
 
-Verbose recordings can be viewed in a special web app for easier analysis and reading. You can have a look at a [demo recording here](https://luckperms.net/verbose/demo).
+调试记录可以在专门的网页应用里查看，分析阅读都更方便。可以看看[这里的演示记录](https://luckperms.net/verbose/demo)。
 
 ___
 
-### Permission trees
-LuckPerms allows you [build "permission trees"](General-Commands#lp-tree-scope-player) of all permissions known to the server. The data is populated using permissions registered to the server by plugins.
+### 权限树
+LuckPerms 允许你为服务器上已知的所有权限[构建"权限树"](General-Commands#lp-tree-scope-player)。这些数据来自各插件注册到服务器的权限。
 
-The tree will grow over time as permissions checked for by plugins on the server are added.
+随着服务器上被检查到的权限不断增加，这棵树也会逐渐长起来。
 
-Trees can be color coded depending on whether a certain player has each permission. This allows you to easily visualise which permissions a player has access to.
+权限树可以按"某个玩家是否拥有该权限"进行着色，这样你就能一眼看出这个玩家到底能访问哪些权限。
 
-Permission trees can be viewed in a special web app for easy viewing and interpretation. You can have a look at a [demo tree here](https://luckperms.net/treeview).
+权限树可以在专门的网页应用里查看，方便阅读和理解。可以看看[这里的演示权限树](https://luckperms.net/treeview)。
 
 ___
 
-### Command interface & tab completion
-The command system is super easy to use and understand. As well as the [documentation available here on the wiki](Command-Usage), command usage and listings can also be viewed in-game.
+### 命令界面与 Tab 补全
+命令系统非常容易上手和理解。除了 [Wiki 上的文档](Command-Usage)，命令用法和列表也可以在游戏内查看。
 
 ![](../img/whyluckperms-3.png)
 
-All LuckPerms commands are fully tab completable, meaning you have to do less typing to get stuff done!
+LuckPerms 的所有命令都完整支持 Tab 补全，能让你少敲很多字！
 
 ![](../img/whyluckperms-4.png)
 
 ___
 
-### Action logging
-LuckPerms makes a detailed log of all changes that are made. If you have a rogue staff member try to give themselves permissions, instead of trawling through the servers log file, you can simply search for any actions executed by them!
+### 操作日志
+LuckPerms 会详细记录所有变更。如果有个不守规矩的管理员偷偷给自己加权限，你不必去翻服务端的日志文件，直接搜索这个人的操作记录就行！
 
 ![](../img/whyluckperms-5.png)
 
-You can also view the history of certain users, groups, or tracks, or look at the actions executed by a user.
+你还可以查看指定用户、权限组或权限组路线的历史记录，也可以查看某个用户执行过哪些操作。
 
 ___
 
-### Supports multiple versions and platforms
-LuckPerms was written in a way which makes it easy for us to support lots of different server types and versions.
+### 支持多个版本与平台
+LuckPerms 的编写方式让我们能轻松支持大量不同的服务端类型和版本。
 
-You can always grab the latest downloads for the platforms we support on the [downloads](https://luckperms.net/download) page!
+你随时可以在[下载页](https://luckperms.net/download)获取我们支持的各平台最新版本！

@@ -1,30 +1,33 @@
-Hello! :wave:
+你好 :wave:
 
-Welcome to the LuckPerms wiki. Here you will find a complete set of documentation for the plugin, outlining how to install, setup, configure and effectively use LuckPerms.
+欢迎来到 LuckPerms Wiki！这里可以找到 LuckPerms 的完整文档，涵盖安装、配置和日常使用的方方面面。
 
-### Where to start?
-If you've never used a permissions plugin before, we suggest you just start at the top and work your way down!
+### 从哪里开始？
 
-The basics of permissions are covered in detail in the [Getting Started](Usage) page.
+如果你此前从未用过权限插件，建议就从这一页开始，从上往下依次阅读。
 
-A more to the point command reference can be found in the [Command Usage](Command-Usage) subpages.
+权限的基础知识在 [快速上手](Usage) 页面中有详细讲解。
 
-### How to get help
+如果你想直接查命令，可以看 [命令用法](Command-Usage) 下的各个子页面。
 
-Support for the project is provided on [Discord](https://discord.gg/luckperms).
+### 如何获取帮助
 
-We would appreciate it if you try to look for an answer to your question here on the wiki first. It saves us having to repeatedly answer the same questions!
+本项目的技术支持通过 [Discord](https://discord.gg/luckperms) 提供。
 
-In particular, check the [FAQ](FAQ) page and the "How To" section. 🙂
+不过还是希望你**先在本 Wiki 里找找答案** —— 这样我们就不用反复回答同样的问题了。
 
-### How to report bugs
+尤其建议先看 [常见问题](FAQ) 页面，以及"操作指南"那一栏。🙂
 
-Bug reports live on [GitHub](https://github.com/LuckPerms/LuckPerms/issues).
+### 如何反馈 Bug
 
-You'll need to create a GitHub account, then open a new "issue".
+Bug 报告在 [GitHub](https://github.com/LuckPerms/LuckPerms/issues) 上提交。
 
-Before reporting a bug, please make sure it is actually being caused by or related to LuckPerms. We get a lot of reports which are caused by other things - please double check! If you're unsure, feel free to ask us in Discord *before* making a report.
+你需要先注册一个 GitHub 账号，然后新建一个 "issue"。
 
-### How to contribute to the wiki
+提交之前，请务必确认问题确实是由 LuckPerms 引起或与之相关。我们收到过大量其实是其他插件导致的报告 —— 请务必先核实！如果你不确定，欢迎**先在 Discord 里问一下**再提交报告。
 
-The text files that make up this wiki are [open source](https://github.com/LuckPerms/wiki) - we always appreciate contributions!
+### 如何参与 Wiki 编写
+
+构成这个 Wiki 的文本文件是[开源的](https://github.com/LuckPerms/wiki) —— 我们随时欢迎贡献！
+
+> 本中文版由天乐工作室维护。若发现翻译错误或遗漏，欢迎在我们的 [QQ 群](https://qm.qq.com/q/qv0OzBz0Ri) 反馈。
