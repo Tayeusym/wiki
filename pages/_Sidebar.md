@@ -59,3 +59,4 @@
 * [**语言与翻译**](Locale-and-Translations)
 * [**占位符**](Placeholders)
 * [**外部连接**](External-connections)
+* [**隐私政策**](Privacy-Policy)
